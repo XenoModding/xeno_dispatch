@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>911 - Emergency Dispatch</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Notruf</h1>
+      <p>Wähle Kategorie und gib eine Nachricht ein</p>
+    </header>
+
+    <main>
+      <label for="job">Kategorie</label>
+      <select id="job">
+        <option value="police">Polizei</option>
+        <option value="ambulance">Ambulanz</option>
+        <option value="fire">Feuerwehr</option>
+      </select>
+
+      <label for="message">Nachricht</label>
+      <textarea id="message" rows="5" placeholder="Beschreibe das Problem..."></textarea>
+
+      <div class="buttons">
+        <button id="send">Senden</button>
+        <button id="close">Schließen</button>
+      </div>
+
+      <div id="status" class="hidden"></div>
+    </main>
+
+    <footer>
+      <small>&copy; Emergency Dispatch</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
